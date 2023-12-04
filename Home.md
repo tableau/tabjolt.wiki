@@ -1,1 +1,1 @@
-Welcome to the tabjolt wiki!
+Welcome to the TabJolt wiki!
